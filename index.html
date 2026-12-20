@@ -3790,4 +3790,20 @@ header .theme-dot{width:11px !important;height:11px !important;min-width:11px !i
 }
 </style>
 
-</body></html>
+</body></html>\n
+<script id="disable-media-context-menu">
+(() => {
+  // Prevent the browser's native "Open image/video in new tab" menu on media.
+  document.addEventListener('contextmenu', (event) => {
+    const media = event.target.closest('img, video, audio, picture, source, canvas');
+    if (media) event.preventDefault();
+  }, true);
+
+  // Also prevent native dragging of images and video previews.
+  document.addEventListener('dragstart', (event) => {
+    if (event.target.closest('img, video, audio, picture, canvas')) {
+      event.preventDefault();
+    }
+  }, true);
+})();
+</script>
