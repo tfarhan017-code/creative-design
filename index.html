@@ -2000,6 +2000,47 @@ header .brand img:hover {
 }
 </style>
 
+
+<style id="smooth-continuous-ticker-fix">
+/* Seamless ticker: three identical groups keep the viewport filled at every point in the loop. */
+.ticker {
+  overflow: hidden !important;
+  width: 100%;
+}
+.ticker-track {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  width: max-content !important;
+  gap: 0 !important;
+  animation: seamlessTicker 36s linear infinite !important;
+  transform: translate3d(0, 0, 0);
+  will-change: transform;
+}
+.ticker-group {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 38px;
+  padding-right: 38px;
+  white-space: nowrap;
+}
+.ticker-group > span,
+.ticker-group > b {
+  flex: 0 0 auto;
+}
+@keyframes seamlessTicker {
+  from { transform: translate3d(0, 0, 0); }
+  to   { transform: translate3d(-33.333333%, 0, 0); }
+}
+@media (max-width: 760px) {
+  .ticker-track { animation-duration: 36s !important; }
+  .ticker-group { gap: 28px; padding-right: 28px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track { animation: none !important; }
+}
+</style>
+
 </head>
 <body>
 <div class="scroll-progress" id="scrollProgress"></div>
@@ -2031,7 +2072,7 @@ header .brand img:hover {
 <section class="hero hero-video-stage"><video class="hero-background-video" autoplay muted loop playsinline preload="auto" aria-label="Creative studio background video"><source src="assets/studioReel.mp4" type="video/mp4"></video><div class="hero-video-shade" aria-hidden="true"></div><div class="container hero-grid">
 <div class="reveal"><div class="eyebrow"><span class="lang-copy" data-bn="সৃজনশীল প্রোডাকশন স্টুডিও · বাংলাদেশ" data-en="Creative production studio · Bangladesh">সৃজনশীল প্রোডাকশন স্টুডিও · বাংলাদেশ</span></div><h1><span class="lang-copy" data-bn="দৃষ্টিনন্দন গল্প।" data-en="Visual stories.">দৃষ্টিনন্দন গল্প।</span><br/><span><span class="lang-copy" data-bn="জীবন্ত" data-en="Moving">জীবন্ত</span></span> <span class="lang-copy" data-bn="ভাবনার প্রকাশ।" data-en=" ideas.">ভাবনার প্রকাশ।</span></h1><p class="hero-copy"><span class="lang-copy" data-bn="আমরা তৈরি করি আকর্ষণীয় গ্রাফিক ডিজাইন, মোশন গ্রাফিক্স, ভিডিও এবং ভিজ্যুয়াল কনটেন্ট—যা ব্র্যান্ডের গল্পকে করে আরও স্পষ্ট, প্রাণবন্ত ও স্মরণীয়।" data-en="We create striking graphic design, motion graphics, compelling videos and powerful visual experiences that help brands communicate, connect and stand out.">আমরা তৈরি করি আকর্ষণীয় গ্রাফিক ডিজাইন, মোশন গ্রাফিক্স, ভিডিও এবং ভিজ্যুয়াল কনটেন্ট—যা ব্র্যান্ডের গল্পকে করে আরও স্পষ্ট, প্রাণবন্ত ও স্মরণীয়।</span></p><div class="hero-actions"><a class="btn btn-primary" href="#gallery"><span class="lang-copy" data-bn="আমাদের কাজ দেখুন" data-en="Explore our work ">আমাদের কাজ দেখুন</span> <b><span class="lang-copy" data-bn="↗" data-en="↗">↗</span></b></a><a class="btn btn-outline" href="#contact"><span class="lang-copy" data-bn="প্রজেক্ট শুরু করুন" data-en="Start a project">প্রজেক্ট শুরু করুন</span></a></div></div>
 </div></section>
-<div class="ticker"><div class="ticker-track"><span><span class="lang-copy" data-bn="মোশন গ্রাফিক্স" data-en="Motion Graphics">মোশন গ্রাফিক্স</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="ভিডিও এডিটিং" data-en="Video Editing">ভিডিও এডিটিং</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="অ্যানিমেশন" data-en="Animation">অ্যানিমেশন</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="ক্রিয়েটিভ ডিরেকশন" data-en="Creative Direction">ক্রিয়েটিভ ডিরেকশন</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="ভিজ্যুয়াল স্টোরিটেলিং" data-en="Visual Storytelling">ভিজ্যুয়াল স্টোরিটেলিং</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="মোশন গ্রাফিক্স" data-en="Motion Graphics">মোশন গ্রাফিক্স</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="ভিডিও এডিটিং" data-en="Video Editing">ভিডিও এডিটিং</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="২ডি অ্যানিমেশন" data-en="2D / 3D Animation">২ডি অ্যানিমেশন</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="ক্রিয়েটিভ ডিরেকশন" data-en="Creative Direction">ক্রিয়েটিভ ডিরেকশন</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="ভিজ্যুয়াল স্টোরিটেলিং" data-en="Visual Storytelling">ভিজ্যুয়াল স্টোরিটেলিং</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b></div></div>
+<div class="ticker"><div class="ticker-track"><div class="ticker-group"><span><span class="lang-copy" data-bn="স্টোরিটেলিং" data-en="Storytelling">স্টোরিটেলিং</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="মোশন গ্রাফিক্স" data-en="Motion Graphics">মোশন গ্রাফিক্স</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="ভিডিও এডিটিং" data-en="Video Editing">ভিডিও এডিটিং</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="২ডি / ৩ডি অ্যানিমেশন" data-en="2D / 3D Animation">২ডি / ৩ডি অ্যানিমেশন</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="ক্রিয়েটিভ ডিরেকশন" data-en="Creative Direction">ক্রিয়েটিভ ডিরেকশন</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="ভিজ্যুয়াল স্টোরিটেলিং" data-en="Visual Storytelling">ভিজ্যুয়াল স্টোরিটেলিং</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b></div><div class="ticker-group"><span><span class="lang-copy" data-bn="স্টোরিটেলিং" data-en="Storytelling">স্টোরিটেলিং</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="মোশন গ্রাফিক্স" data-en="Motion Graphics">মোশন গ্রাফিক্স</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="ভিডিও এডিটিং" data-en="Video Editing">ভিডিও এডিটিং</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="২ডি / ৩ডি অ্যানিমেশন" data-en="2D / 3D Animation">২ডি / ৩ডি অ্যানিমেশন</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="ক্রিয়েটিভ ডিরেকশন" data-en="Creative Direction">ক্রিয়েটিভ ডিরেকশন</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="ভিজ্যুয়াল স্টোরিটেলিং" data-en="Visual Storytelling">ভিজ্যুয়াল স্টোরিটেলিং</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b></div><div class="ticker-group"><span><span class="lang-copy" data-bn="স্টোরিটেলিং" data-en="Storytelling">স্টোরিটেলিং</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="মোশন গ্রাফিক্স" data-en="Motion Graphics">মোশন গ্রাফিক্স</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="ভিডিও এডিটিং" data-en="Video Editing">ভিডিও এডিটিং</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="২ডি / ৩ডি অ্যানিমেশন" data-en="2D / 3D Animation">২ডি / ৩ডি অ্যানিমেশন</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="ক্রিয়েটিভ ডিরেকশন" data-en="Creative Direction">ক্রিয়েটিভ ডিরেকশন</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b><span><span class="lang-copy" data-bn="ভিজ্যুয়াল স্টোরিটেলিং" data-en="Visual Storytelling">ভিজ্যুয়াল স্টোরিটেলিং</span></span><b><span class="lang-copy" data-bn="✳" data-en="✳">✳</span></b></div></div></div></div>
 <section class="industries"><div class="container"><div class="section-top reveal"><div><div class="eyebrow"><span class="lang-copy" data-bn="০১ / সৃজনশীলতার ক্ষেত্র" data-en="01 / Creative industries">০১ / সৃজনশীলতার ক্ষেত্র</span></div><h2><span class="lang-copy" data-bn="প্রতিটি গল্পের জন্য" data-en="Visuals for every">প্রতিটি গল্পের জন্য</span><br/><span style="color:var(--blue)"><span class="lang-copy" data-bn="উপযুক্ত ভিজ্যুয়াল।" data-en="kind of story.">উপযুক্ত ভিজ্যুয়াল।</span></span></h2></div><p><span class="lang-copy" data-bn="ব্র্যান্ড, ব্যবসা, ক্রিয়েটর ও এজেন্সির সঙ্গে কাজ করে আমরা তৈরি করি মানসম্মত কনটেন্ট, যা সহজেই পৌঁছে দেয় আপনার বার্তা।" data-en="We collaborate with brands, businesses, creators and agencies to produce content that looks exceptional and communicates with clarity.">ব্র্যান্ড, ব্যবসা, ক্রিয়েটর ও এজেন্সির সঙ্গে কাজ করে আমরা তৈরি করি মানসম্মত কনটেন্ট, যা সহজেই পৌঁছে দেয় আপনার বার্তা।</span></p></div>
 <div class="industry-stage"><div class="industry-grid">
 <div class="industry"><img alt="Fashion campaign" src="fashion.jpg"/><strong><span class="lang-copy" data-bn="ফ্যাশন ও লাইফস্টাইল" data-en="Fashion &amp; Lifestyle">ফ্যাশন ও লাইফস্টাইল</span></strong></div>
@@ -2068,7 +2109,7 @@ header .brand img:hover {
 <div class="steps"><div class="step reveal"><small><span class="lang-copy" data-bn="০১ — জানা" data-en="01 — DISCOVER">০১ — জানা</span></small><h3><span class="lang-copy" data-bn="বুঝে নেওয়া" data-en="Understand">বুঝে নেওয়া</span></h3><p><span class="lang-copy" data-bn="আপনার ব্র্যান্ড, দর্শক, লক্ষ্য ও প্রয়োজন সম্পর্কে বিস্তারিত জানি।" data-en="We learn about your brand, audience, objectives and creative requirements.">আপনার ব্র্যান্ড, দর্শক, লক্ষ্য ও প্রয়োজন সম্পর্কে বিস্তারিত জানি।</span></p></div><div class="step reveal"><small><span class="lang-copy" data-bn="০২ — পরিকল্পনা" data-en="02 — CONCEPT">০২ — পরিকল্পনা</span></small><h3><span class="lang-copy" data-bn="ভাবনা তৈরি" data-en="Imagine">ভাবনা তৈরি</span></h3><p><span class="lang-copy" data-bn="কাজের দিকনির্দেশনা, ভিজ্যুয়াল ভাষা ও গল্প বলার ধরন নির্ধারণ করি।" data-en="We develop the direction, visual language and storytelling approach.">কাজের দিকনির্দেশনা, ভিজ্যুয়াল ভাষা ও গল্প বলার ধরন নির্ধারণ করি।</span></p></div><div class="step reveal"><small><span class="lang-copy" data-bn="০৩ — নির্মাণ" data-en="03 — CREATE">০৩ — নির্মাণ</span></small><h3><span class="lang-copy" data-bn="তৈরি করা" data-en="Produce">তৈরি করা</span></h3><p><span class="lang-copy" data-bn="আমাদের টিম যত্নসহকারে এডিট, ডিজাইন, অ্যানিমেশন ও প্রতিটি ফ্রেম পরিমার্জন করে।" data-en="Our team edits, designs, animates and refines every frame with care.">আমাদের টিম যত্নসহকারে এডিট, ডিজাইন, অ্যানিমেশন ও প্রতিটি ফ্রেম পরিমার্জন করে।</span></p></div><div class="step reveal"><small><span class="lang-copy" data-bn="০৪ — ডেলিভারি" data-en="04 — DELIVER">০৪ — ডেলিভারি</span></small><h3><span class="lang-copy" data-bn="প্রকাশ" data-en="Launch">প্রকাশ</span></h3><p><span class="lang-copy" data-bn="পর্যালোচনা ও পরিমার্জনের পর আপনার প্ল্যাটফর্মের উপযোগী ফাইনাল ফাইল বুঝিয়ে দিই।" data-en="We review, polish and deliver final assets ready for your platforms.">পর্যালোচনা ও পরিমার্জনের পর আপনার প্ল্যাটফর্মের উপযোগী ফাইনাল ফাইল বুঝিয়ে দিই।</span></p></div></div>
 </div></section>
 <section id="faq"><div class="container faq"><div class="reveal"><div class="eyebrow"><span class="lang-copy" data-bn="০৬ / জেনে নিন" data-en="06 / Good to know">০৬ / জেনে নিন</span></div><h2><span class="lang-copy" data-bn="সাধারণ" data-en="Frequently">সাধারণ</span><br/><span class="lang-copy" data-bn="জিজ্ঞাসিত" data-en="asked">জিজ্ঞাসিত</span><br/><span class="lang-copy" data-bn="প্রশ্ন।" data-en="questions.">প্রশ্ন।</span></h2></div><div class="faq-list reveal">
-<div class="faq-item active"><button class="faq-q" type="button" aria-expanded="true"><span class="lang-copy" data-bn="আপনারা কী ধরনের প্রজেক্ট করেন?" data-en="What kind of projects do you take on?">আপনারা কী ধরনের প্রজেক্ট করেন?</span><span><span class="lang-copy" data-bn="+" data-en="+">+</span></span></button><div class="faq-a"><span class="lang-copy" data-bn="আমরা ভিডিও এডিটিং, মোশন গ্রাফিক্স, অ্যানিমেশন, সোশ্যাল মিডিয়া কনটেন্ট ও সৃজনশীল ক্যাম্পেইন নিয়ে কাজ করি।" data-en="We work on video editing, motion graphics, animation, social media content and creative campaigns.">আমরা ভিডিও এডিটিং, মোশন গ্রাফিক্স, অ্যানিমেশন, সোশ্যাল মিডিয়া কনটেন্ট ও সৃজনশীল ক্যাম্পেইন নিয়ে কাজ করি।</span></div></div>
+<div class="faq-item active"><button class="faq-q" type="button" aria-expanded="true"><span class="lang-copy" data-bn="আপনারা কী ধরনের প্রজেক্ট করেন?" data-en="What kind of projects do you take on?">আপনারা কী ধরনের প্রজেক্ট করেন?</span><span><span class="lang-copy" data-bn="+" data-en="+">+</span></span></button><div class="faq-a"><span class="lang-copy" data-bn="আমরা ভিডিও এডিটিং, মোশন গ্রাফিক্স, অ্যানিমেশন, সোশ্যাল মিডিয়া কনটেন্ট ও সৃজনশীল ক্যাম্পেইন নিয়ে কাজ করি।" data-en="We work on video editing, motion graphics, animation, 3D visuals, social media content and creative campaigns.">আমরা ভিডিও এডিটিং, মোশন গ্রাফিক্স, অ্যানিমেশন, সোশ্যাল মিডিয়া কনটেন্ট ও সৃজনশীল ক্যাম্পেইন নিয়ে কাজ করি।</span></div></div>
 <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span class="lang-copy" data-bn="বিদ্যমান ব্র্যান্ড স্টাইল অনুসরণ করতে পারবেন?" data-en="Can you work with an existing brand style?">বিদ্যমান ব্র্যান্ড স্টাইল অনুসরণ করতে পারবেন?</span><span><span class="lang-copy" data-bn="+" data-en="+">+</span></span></button><div class="faq-a"><span class="lang-copy" data-bn="অবশ্যই। আপনার ব্র্যান্ড গাইডলাইন, রেফারেন্স ও ভিজ্যুয়াল স্ট্যান্ডার্ড অনুসরণ করে কাজ করতে পারি।" data-en="Yes. We can follow your existing brand guidelines, references and visual standards to keep everything consistent.">অবশ্যই। আপনার ব্র্যান্ড গাইডলাইন, রেফারেন্স ও ভিজ্যুয়াল স্ট্যান্ডার্ড অনুসরণ করে কাজ করতে পারি।</span></div></div>
 <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span class="lang-copy" data-bn="এজেন্সি ও ব্যবসা প্রতিষ্ঠানের সঙ্গে কাজ করেন?" data-en="Do you work with agencies and businesses?">এজেন্সি ও ব্যবসা প্রতিষ্ঠানের সঙ্গে কাজ করেন?</span><span><span class="lang-copy" data-bn="+" data-en="+">+</span></span></button><div class="faq-a"><span class="lang-copy" data-bn="হ্যাঁ। আমরা ব্যবসা প্রতিষ্ঠান, এজেন্সি, ক্রিয়েটর ও ইন-হাউস মার্কেটিং টিমের সঙ্গে কাজ করি।" data-en="Yes. We collaborate with businesses, agencies, creators and in-house marketing teams.">হ্যাঁ। আমরা ব্যবসা প্রতিষ্ঠান, এজেন্সি, ক্রিয়েটর ও ইন-হাউস মার্কেটিং টিমের সঙ্গে কাজ করি।</span></div></div>
 <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span class="lang-copy" data-bn="প্রজেক্টের খরচ কীভাবে জানতে পারি?" data-en="How can I get a project estimate?">প্রজেক্টের খরচ কীভাবে জানতে পারি?</span><span><span class="lang-copy" data-bn="+" data-en="+">+</span></span></button><div class="faq-a"><span class="lang-copy" data-bn="যোগাযোগের মাধ্যমে প্রজেক্টের বিবরণ, প্রয়োজনীয় কাজ ও সময়সীমা জানান। এরপর আমরা বিস্তারিত আলোচনা করব।" data-en="Send us your project brief, expected deliverables and timeline through the contact section. We can discuss the next steps.">যোগাযোগের মাধ্যমে প্রজেক্টের বিবরণ, প্রয়োজনীয় কাজ ও সময়সীমা জানান। এরপর আমরা বিস্তারিত আলোচনা করব।</span></div></div>
@@ -2090,9 +2131,7 @@ header .brand img:hover {
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></svg>
         <span class="footer-icon-label">PORTFOLIO</span>
       </a>
-      <a href="mailto:farhan.graphicses@gmail.com"
-   aria-label="Email"
-   title="Email">
+      <a href="#contact" aria-label="Email" title="Email">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
         <span class="footer-icon-label">EMAIL</span>
       </a>
@@ -3323,6 +3362,49 @@ section:not(.hero) {
 }
 </style>
 
+
+<style id="selected-work-no-cutoff-fix">
+/* Archive height follows all six cards, so the next section never overlaps them. */
+#gallery{
+  height:auto !important; min-height:0 !important; overflow:visible !important;
+  padding-top:clamp(70px,8vh,110px) !important;
+  padding-bottom:clamp(70px,8vh,110px) !important;
+}
+#gallery > .container{
+  height:auto !important; min-height:0 !important; overflow:visible !important;
+  align-items:start !important;
+}
+#gallery .gallery-grid{
+  height:auto !important; min-height:0 !important;
+  grid-auto-rows:auto !important; overflow:visible !important;
+  padding-bottom:12px !important;
+}
+#gallery .gallery-card,
+#gallery .gallery-card:nth-child(n){contain:layout paint !important}
+@media (min-width:761px){
+  #gallery > .container{grid-template-columns:minmax(0,1.72fr) minmax(300px,.9fr) !important}
+  #gallery .section-top{position:sticky !important;top:clamp(70px,16vh,150px) !important}
+}
+@media (max-width:760px){
+  #gallery{height:auto !important;min-height:0 !important;overflow:visible !important;padding:64px 0 58px !important}
+  #gallery > .container{min-height:0 !important;height:auto !important;overflow:visible !important}
+  #gallery .gallery-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+    grid-auto-rows:auto !important;gap:20px 12px !important;overflow:visible !important;
+  }
+  #gallery .gallery-card,
+  #gallery .gallery-card:nth-child(n){
+    height:auto !important;min-height:0 !important;aspect-ratio:4 / 5 !important;
+    transform:none !important;contain:layout paint !important;
+  }
+}
+@media (max-width:420px){
+  #gallery .gallery-grid{grid-template-columns:1fr !important;gap:16px !important}
+  #gallery .gallery-card,
+  #gallery .gallery-card:nth-child(n){aspect-ratio:16 / 11 !important}
+}
+</style>
+
 <script id="bzm-reference-gallery-parallax">
 (function(){
   function init(){
@@ -3359,7 +3441,7 @@ section:not(.hero) {
       const distance=window.scrollY-sectionStart;
       cards.forEach((card,index)=>{
         const speed=speeds[index%speeds.length];
-        const drift=Math.max(-190,Math.min(190,distance*(1-speed)));
+        const drift=Math.max(-36,Math.min(36,distance*(1-speed)));
         card.style.setProperty('--bzm-gallery-y',drift.toFixed(1)+'px');
       });
     }
@@ -3967,4 +4049,155 @@ header .brand small { display: none !important; }
 }
 </style>
 
-</body></html>
+
+
+<style id="mobile-contact-reveal-and-header-logo-fix">
+/* On phones, show the complete contact section instead of revealing it
+   through a circle that can leave most of the section hidden. */
+@media (max-width: 760px) {
+  #contact.contact {
+    clip-path: none !important;
+    -webkit-clip-path: none !important;
+    --contact-circle-progress: 1 !important;
+    will-change: auto !important;
+  }
+}
+
+/* Slightly reduce the desktop header logo while preserving the layout.
+   Keep the mobile logo compact as well. */
+header .brand img {
+  width: 64px !important;
+  height: 56px !important;
+  flex-basis: 64px !important;
+}
+header .brand > .brand-title {
+  font-size: 15px !important;
+}
+@media (max-width: 760px) {
+  header .brand img {
+    width: 46px !important;
+    height: 42px !important;
+    flex-basis: 46px !important;
+  }
+  header .brand > .brand-title {
+    font-size: 12px !important;
+  }
+}
+</style>
+
+
+
+
+
+
+<style id="selected-work-two-vertical-rails-final">
+/* Full-size archive columns. Reserve real space for the complete opposite-direction travel. */
+@media (min-width: 761px) {
+  #gallery {
+    height:auto !important; min-height:0 !important;
+    overflow:visible !important;
+    /* The rails move within this reserved breathing room, never outside the section. */
+    padding:clamp(280px, 30vh, 340px) 0 !important;
+  }
+  #gallery > .container {
+    width:min(1440px, calc(100% - 8vw)) !important;
+    max-width:1440px !important;
+    display:grid !important;
+    grid-template-columns:minmax(0, 1.35fr) minmax(300px, .9fr) !important;
+    grid-template-rows:auto 1fr !important;
+    column-gap:clamp(34px, 5vw, 88px) !important;
+    align-items:start !important;
+    height:auto !important; min-height:0 !important;
+    overflow:visible !important;
+  }
+  #gallery .gallery-grid {
+    grid-column:1 !important; grid-row:1 / span 2 !important;
+    display:grid !important;
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+    align-items:start !important;
+    gap:clamp(18px,2vw,30px) !important;
+    width:100% !important; max-width:none !important;
+    margin:0 !important; padding:0 !important;
+    overflow:visible !important; transform:none !important; animation:none !important;
+  }
+  #gallery .section-top {
+    grid-column:2 !important; grid-row:1 !important;
+    position:sticky !important; top:13vh !important;
+    display:flex !important; flex-direction:column !important;
+    align-items:flex-start !important; gap:28px !important;
+    margin:0 !important; padding-top:6vh !important;
+  }
+  #gallery .section-top h2 {font-size:clamp(48px,5.8vw,88px) !important;line-height:.92 !important}
+  #gallery .section-top > p {max-width:330px !important;font-size:14px !important;line-height:1.8 !important}
+  #gallery .gallery-rail {
+    display:flex !important; flex-direction:column !important;
+    gap:clamp(18px,2vw,30px) !important; min-width:0 !important;
+    will-change:transform; transform:translate3d(0,0,0);
+  }
+  #gallery .gallery-rail-left {margin-top:0 !important}
+  #gallery .gallery-rail-right {margin-top:clamp(110px,13vw,190px) !important}
+  #gallery .gallery-card,
+  #gallery .gallery-card:nth-child(n) {
+    position:relative !important; display:block !important;
+    flex:0 0 auto !important; width:100% !important;
+    height:clamp(360px,38vw,540px) !important; min-height:360px !important;
+    margin:0 !important; overflow:hidden !important;
+    grid-column:auto !important; grid-row:auto !important;
+    transform:none !important; contain:layout paint !important;
+  }
+  #gallery .gallery-card img,
+  #gallery .gallery-card video {
+    display:block !important; width:100% !important; height:100% !important;
+    min-height:100% !important; object-fit:cover !important;
+  }
+}
+@media (max-width:760px) {
+  #gallery {height:auto !important;min-height:0 !important;overflow:visible !important;padding:76px 0 64px !important}
+  #gallery > .container {display:flex !important;flex-direction:column !important;gap:28px !important;overflow:visible !important}
+  #gallery .section-top {position:relative !important;inset:auto !important;margin:0 !important}
+  #gallery .gallery-grid {display:grid !important;grid-template-columns:minmax(0,1fr) !important;width:100% !important;gap:18px !important;transform:none !important;animation:none !important}
+  #gallery .gallery-rail {display:contents !important;transform:none !important}
+  #gallery .gallery-card,
+  #gallery .gallery-card:nth-child(n) {width:100% !important;height:clamp(320px,78vw,460px) !important;min-height:320px !important;aspect-ratio:auto !important;margin:0 !important;transform:none !important}
+  #gallery .gallery-card img,#gallery .gallery-card video {width:100% !important;height:100% !important;object-fit:cover !important}
+}
+@media (prefers-reduced-motion:reduce) {#gallery .gallery-rail {transform:none !important}}
+</style>
+<script id="selected-work-two-vertical-rails-controller">
+(() => {
+  const init = () => {
+    const section=document.querySelector('#gallery');
+    const grid=section?.querySelector('.gallery-grid');
+    if(!section || !grid || section.dataset.twoRailsReady) return;
+    const cards=[...grid.querySelectorAll('.gallery-card')];
+    if(cards.length<2) return;
+    section.dataset.twoRailsReady='true';
+    const left=document.createElement('div'), right=document.createElement('div');
+    left.className='gallery-rail gallery-rail-left';
+    right.className='gallery-rail gallery-rail-right';
+    cards.forEach((card,i)=>(i%2===0?left:right).appendChild(card));
+    grid.replaceChildren(left,right);
+    const desktop=window.matchMedia('(min-width: 761px) and (prefers-reduced-motion: no-preference)');
+    let raf=0;
+    function update(){
+      raf=0;
+      if(!desktop.matches){left.style.transform='';right.style.transform='';return;}
+      const rect=section.getBoundingClientRect();
+      const available=Math.max(1,section.offsetHeight-window.innerHeight);
+      const progress=Math.max(0,Math.min(1,-rect.top/available));
+      const travel=Math.min(220,Math.max(160,window.innerHeight*.24));
+      left.style.transform=`translate3d(0,${(-progress*travel).toFixed(1)}px,0)`;
+      right.style.transform=`translate3d(0,${(progress*travel).toFixed(1)}px,0)`;
+    }
+    const schedule=()=>{if(!raf)raf=requestAnimationFrame(update)};
+    window.addEventListener('scroll',schedule,{passive:true});
+    window.addEventListener('resize',schedule,{passive:true});
+    window.addEventListener('load',schedule,{once:true});
+    if('ResizeObserver' in window){const ro=new ResizeObserver(schedule);ro.observe(section);ro.observe(left);ro.observe(right);}
+    update();
+  };
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init,{once:true}); else init();
+})();
+</script>
+
+</body></html>\n
